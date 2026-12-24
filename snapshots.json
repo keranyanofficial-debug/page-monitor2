@@ -20,9 +20,9 @@
     "url": "https://www.data.jma.go.jp/developer/xml/feed/extra.xml",
     "selector": "",
     "keyword": "地震|津波|特別警報",
-    "hash": "4f7cfee57763798dda0a58553da6f488be259b7e08950ce444fd8210da826032",
+    "hash": "f021e08ddce7cb627f5ceee1b696c0cf9a4cca8d3baa02492b1fb34439ebe2fc",
     "preview": "気象特別警報・警報・注意報 / 気象特別警報・警報・注意報 / 気象特別警報・警報・注意報 / 気象特別警報・警報・注意報 / 気象特別警報・警報・注意報",
-    "updated_at_jst": "2026-12-23 14:51:18 JST"
+    "updated_at_jst": "2026-12-24 14:55:30 JST"
   },
   "egov_news": {
     "name": "e-Gov お知らせ",
